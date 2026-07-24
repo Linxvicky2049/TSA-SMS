@@ -1,0 +1,102 @@
+[
+  {
+    "studentId": "TS-DE-041",
+    "name": "Chinedu Okafor",
+    "email": "chinedu.okafor@design.tsacademy.edu",
+    "age": 22,
+    "track": "Design",
+    "enrollmentDate": "2024-08-21",
+    "gpa": 3.2,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-DE-042",
+    "name": "Amara Nwosu",
+    "email": "amara.nwosu@design.tsacademy.edu",
+    "age": 25,
+    "track": "Design",
+    "enrollmentDate": "2024-06-11",
+    "gpa": 3.86,
+    "status": "Graduated"
+  },
+  {
+    "studentId": "TS-DE-043",
+    "name": "Tobenna Eze",
+    "email": "tobenna.eze@design.tsacademy.edu",
+    "age": 26,
+    "track": "Design",
+    "enrollmentDate": "2025-04-26",
+    "gpa": 2.89,
+    "status": "Graduated"
+  },
+  {
+    "studentId": "TS-DE-044",
+    "name": "Ifeoma Chukwu",
+    "email": "ifeoma.chukwu@design.tsacademy.edu",
+    "age": 25,
+    "track": "Design",
+    "enrollmentDate": "2024-12-12",
+    "gpa": 3.14,
+    "status": "On Leave"
+  },
+  {
+    "studentId": "TS-DE-045",
+    "name": "Emeka Obi",
+    "email": "emeka.obi@design.tsacademy.edu",
+    "age": 22,
+    "track": "Design",
+    "enrollmentDate": "2023-06-15",
+    "gpa": 2.93,
+    "status": "On Leave"
+  },
+  {
+    "studentId": "TS-DE-046",
+    "name": "Ngozi Adeyemi",
+    "email": "ngozi.adeyemi@design.tsacademy.edu",
+    "age": 25,
+    "track": "Design",
+    "enrollmentDate": "2024-06-19",
+    "gpa": 2.51,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-DE-047",
+    "name": "Uchenna Bello",
+    "email": "uchenna.bello@design.tsacademy.edu",
+    "age": 27,
+    "track": "Design",
+    "enrollmentDate": "2024-04-20",
+    "gpa": 2.57,
+    "status": "On Leave"
+  },
+  {
+    "studentId": "TS-DE-048",
+    "name": "Chiamaka Udo",
+    "email": "chiamaka.udo@design.tsacademy.edu",
+    "age": 20,
+    "track": "Design",
+    "enrollmentDate": "2024-10-02",
+    "gpa": 3.65,
+    "status": "On Leave"
+  },
+  {
+    "studentId": "TS-DE-049",
+    "name": "Kelechi Anya",
+    "email": "kelechi.anya@design.tsacademy.edu",
+    "age": 20,
+    "track": "Design",
+    "enrollmentDate": "2025-09-18",
+    "gpa": 3.09,
+    "status": "Graduated"
+  },
+  {
+    "studentId": "TS-DE-050",
+    "name": "Blessing Okoye",
+    "email": "blessing.okoye@design.tsacademy.edu",
+    "age": 27,
+    "track": "Design",
+    "enrollmentDate": "2024-08-22",
+    "gpa": 2.78,
+    "status": "Graduated"
+  }
+]

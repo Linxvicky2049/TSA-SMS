@@ -1,0 +1,102 @@
+[
+  {
+    "studentId": "TS-FR-011",
+    "name": "Femi Adekunle",
+    "email": "femi.adekunle@frontend.tsacademy.edu",
+    "age": 24,
+    "track": "Frontend",
+    "enrollmentDate": "2023-07-19",
+    "gpa": 2.72,
+    "status": "On Leave"
+  },
+  {
+    "studentId": "TS-FR-012",
+    "name": "Zainab Musa",
+    "email": "zainab.musa@frontend.tsacademy.edu",
+    "age": 25,
+    "track": "Frontend",
+    "enrollmentDate": "2023-02-18",
+    "gpa": 3.25,
+    "status": "Graduated"
+  },
+  {
+    "studentId": "TS-FR-013",
+    "name": "Segun Balogun",
+    "email": "segun.balogun@frontend.tsacademy.edu",
+    "age": 18,
+    "track": "Frontend",
+    "enrollmentDate": "2024-05-20",
+    "gpa": 3.86,
+    "status": "On Leave"
+  },
+  {
+    "studentId": "TS-FR-014",
+    "name": "Ada Chukwuma",
+    "email": "ada.chukwuma@frontend.tsacademy.edu",
+    "age": 25,
+    "track": "Frontend",
+    "enrollmentDate": "2023-04-06",
+    "gpa": 3.55,
+    "status": "Graduated"
+  },
+  {
+    "studentId": "TS-FR-015",
+    "name": "Bola Ogunleye",
+    "email": "bola.ogunleye@frontend.tsacademy.edu",
+    "age": 22,
+    "track": "Frontend",
+    "enrollmentDate": "2024-07-21",
+    "gpa": 3.27,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-FR-016",
+    "name": "Ifeanyi Nnamdi",
+    "email": "ifeanyi.nnamdi@frontend.tsacademy.edu",
+    "age": 19,
+    "track": "Frontend",
+    "enrollmentDate": "2024-12-13",
+    "gpa": 3.36,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-FR-017",
+    "name": "Halima Suleiman",
+    "email": "halima.suleiman@frontend.tsacademy.edu",
+    "age": 18,
+    "track": "Frontend",
+    "enrollmentDate": "2024-03-20",
+    "gpa": 2.57,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-FR-018",
+    "name": "Tunde Bakare",
+    "email": "tunde.bakare@frontend.tsacademy.edu",
+    "age": 24,
+    "track": "Frontend",
+    "enrollmentDate": "2024-02-08",
+    "gpa": 3.12,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-FR-019",
+    "name": "Chidinma Eze",
+    "email": "chidinma.eze@frontend.tsacademy.edu",
+    "age": 21,
+    "track": "Frontend",
+    "enrollmentDate": "2024-03-02",
+    "gpa": 2.59,
+    "status": "On Leave"
+  },
+  {
+    "studentId": "TS-FR-020",
+    "name": "Yusuf Aliyu",
+    "email": "yusuf.aliyu@frontend.tsacademy.edu",
+    "age": 22,
+    "track": "Frontend",
+    "enrollmentDate": "2025-02-20",
+    "gpa": 3.6,
+    "status": "Active"
+  }
+]

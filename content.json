@@ -1,0 +1,102 @@
+[
+  {
+    "studentId": "TS-CO-031",
+    "name": "Esther Idris",
+    "email": "esther.idris@content.tsacademy.edu",
+    "age": 27,
+    "track": "Content",
+    "enrollmentDate": "2023-02-14",
+    "gpa": 2.97,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-CO-032",
+    "name": "Daniel Okwu",
+    "email": "daniel.okwu@content.tsacademy.edu",
+    "age": 19,
+    "track": "Content",
+    "enrollmentDate": "2025-11-17",
+    "gpa": 3.37,
+    "status": "Graduated"
+  },
+  {
+    "studentId": "TS-CO-033",
+    "name": "Faith Yakubu",
+    "email": "faith.yakubu@content.tsacademy.edu",
+    "age": 19,
+    "track": "Content",
+    "enrollmentDate": "2024-04-28",
+    "gpa": 2.94,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-CO-034",
+    "name": "Kingsley Amadi",
+    "email": "kingsley.amadi@content.tsacademy.edu",
+    "age": 21,
+    "track": "Content",
+    "enrollmentDate": "2023-05-07",
+    "gpa": 3.68,
+    "status": "Graduated"
+  },
+  {
+    "studentId": "TS-CO-035",
+    "name": "Ruth Ibrahim",
+    "email": "ruth.ibrahim@content.tsacademy.edu",
+    "age": 21,
+    "track": "Content",
+    "enrollmentDate": "2024-05-22",
+    "gpa": 2.55,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-CO-036",
+    "name": "Emmanuel Kalu",
+    "email": "emmanuel.kalu@content.tsacademy.edu",
+    "age": 26,
+    "track": "Content",
+    "enrollmentDate": "2025-10-01",
+    "gpa": 3.08,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-CO-037",
+    "name": "Patience Effiom",
+    "email": "patience.effiom@content.tsacademy.edu",
+    "age": 27,
+    "track": "Content",
+    "enrollmentDate": "2025-06-15",
+    "gpa": 3.79,
+    "status": "On Leave"
+  },
+  {
+    "studentId": "TS-CO-038",
+    "name": "Isaac Waziri",
+    "email": "isaac.waziri@content.tsacademy.edu",
+    "age": 24,
+    "track": "Content",
+    "enrollmentDate": "2023-09-28",
+    "gpa": 2.8,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-CO-039",
+    "name": "Mary Chukwuemeka",
+    "email": "mary.chukwuemeka@content.tsacademy.edu",
+    "age": 18,
+    "track": "Content",
+    "enrollmentDate": "2025-05-11",
+    "gpa": 3.23,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-CO-040",
+    "name": "John Etim",
+    "email": "john.etim@content.tsacademy.edu",
+    "age": 24,
+    "track": "Content",
+    "enrollmentDate": "2023-06-28",
+    "gpa": 3.66,
+    "status": "Graduated"
+  }
+]

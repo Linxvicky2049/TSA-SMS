@@ -1,0 +1,102 @@
+[
+  {
+    "studentId": "TS-BA-001",
+    "name": "Chinedu Okafor",
+    "email": "chinedu.okafor@backend.tsacademy.edu",
+    "age": 25,
+    "track": "Backend",
+    "enrollmentDate": "2023-12-25",
+    "gpa": 3.87,
+    "status": "On Leave"
+  },
+  {
+    "studentId": "TS-BA-002",
+    "name": "Amara Nwosu",
+    "email": "amara.nwosu@backend.tsacademy.edu",
+    "age": 21,
+    "track": "Backend",
+    "enrollmentDate": "2025-05-13",
+    "gpa": 3.59,
+    "status": "Graduated"
+  },
+  {
+    "studentId": "TS-BA-003",
+    "name": "Tobenna Eze",
+    "email": "tobenna.eze@backend.tsacademy.edu",
+    "age": 23,
+    "track": "Backend",
+    "enrollmentDate": "2024-01-07",
+    "gpa": 3.86,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-BA-004",
+    "name": "Ifeoma Chukwu",
+    "email": "ifeoma.chukwu@backend.tsacademy.edu",
+    "age": 27,
+    "track": "Backend",
+    "enrollmentDate": "2025-11-22",
+    "gpa": 2.63,
+    "status": "On Leave"
+  },
+  {
+    "studentId": "TS-BA-005",
+    "name": "Emeka Obi",
+    "email": "emeka.obi@backend.tsacademy.edu",
+    "age": 19,
+    "track": "Backend",
+    "enrollmentDate": "2024-04-12",
+    "gpa": 3.58,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-BA-006",
+    "name": "Ngozi Adeyemi",
+    "email": "ngozi.adeyemi@backend.tsacademy.edu",
+    "age": 18,
+    "track": "Backend",
+    "enrollmentDate": "2024-05-21",
+    "gpa": 2.55,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-BA-007",
+    "name": "Uchenna Bello",
+    "email": "uchenna.bello@backend.tsacademy.edu",
+    "age": 21,
+    "track": "Backend",
+    "enrollmentDate": "2025-11-03",
+    "gpa": 3.18,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-BA-008",
+    "name": "Chiamaka Udo",
+    "email": "chiamaka.udo@backend.tsacademy.edu",
+    "age": 24,
+    "track": "Backend",
+    "enrollmentDate": "2025-11-05",
+    "gpa": 3.84,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-BA-009",
+    "name": "Kelechi Anya",
+    "email": "kelechi.anya@backend.tsacademy.edu",
+    "age": 24,
+    "track": "Backend",
+    "enrollmentDate": "2025-04-17",
+    "gpa": 3.52,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-BA-010",
+    "name": "Blessing Okoye",
+    "email": "blessing.okoye@backend.tsacademy.edu",
+    "age": 21,
+    "track": "Backend",
+    "enrollmentDate": "2023-03-15",
+    "gpa": 3.96,
+    "status": "Active"
+  }
+]

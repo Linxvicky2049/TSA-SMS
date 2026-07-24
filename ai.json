@@ -1,0 +1,102 @@
+[
+  {
+    "studentId": "TS-AI-021",
+    "name": "Grace Effiong",
+    "email": "grace.effiong@ai.tsacademy.edu",
+    "age": 24,
+    "track": "AI",
+    "enrollmentDate": "2025-09-18",
+    "gpa": 3.51,
+    "status": "Graduated"
+  },
+  {
+    "studentId": "TS-AI-022",
+    "name": "Michael Osei",
+    "email": "michael.osei@ai.tsacademy.edu",
+    "age": 26,
+    "track": "AI",
+    "enrollmentDate": "2024-07-25",
+    "gpa": 3.27,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-AI-023",
+    "name": "Fatima Bello",
+    "email": "fatima.bello@ai.tsacademy.edu",
+    "age": 26,
+    "track": "AI",
+    "enrollmentDate": "2023-07-05",
+    "gpa": 2.63,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-AI-024",
+    "name": "David Okon",
+    "email": "david.okon@ai.tsacademy.edu",
+    "age": 19,
+    "track": "AI",
+    "enrollmentDate": "2024-06-19",
+    "gpa": 3.39,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-AI-025",
+    "name": "Precious Ike",
+    "email": "precious.ike@ai.tsacademy.edu",
+    "age": 20,
+    "track": "AI",
+    "enrollmentDate": "2025-07-10",
+    "gpa": 3.92,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-AI-026",
+    "name": "Samuel Ojo",
+    "email": "samuel.ojo@ai.tsacademy.edu",
+    "age": 26,
+    "track": "AI",
+    "enrollmentDate": "2024-11-14",
+    "gpa": 3.01,
+    "status": "On Leave"
+  },
+  {
+    "studentId": "TS-AI-027",
+    "name": "Rita Nwachukwu",
+    "email": "rita.nwachukwu@ai.tsacademy.edu",
+    "age": 27,
+    "track": "AI",
+    "enrollmentDate": "2025-11-17",
+    "gpa": 3.84,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-AI-028",
+    "name": "Peter Danladi",
+    "email": "peter.danladi@ai.tsacademy.edu",
+    "age": 20,
+    "track": "AI",
+    "enrollmentDate": "2023-09-10",
+    "gpa": 2.53,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-AI-029",
+    "name": "Joy Umeh",
+    "email": "joy.umeh@ai.tsacademy.edu",
+    "age": 23,
+    "track": "AI",
+    "enrollmentDate": "2025-02-27",
+    "gpa": 3.27,
+    "status": "Active"
+  },
+  {
+    "studentId": "TS-AI-030",
+    "name": "Victor Adama",
+    "email": "victor.adama@ai.tsacademy.edu",
+    "age": 19,
+    "track": "AI",
+    "enrollmentDate": "2023-09-18",
+    "gpa": 2.94,
+    "status": "Active"
+  }
+]
